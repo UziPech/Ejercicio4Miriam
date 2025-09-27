@@ -1,0 +1,2 @@
+// Setup para Jest
+export {};
